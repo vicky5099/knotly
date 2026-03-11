@@ -1,0 +1,364 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+@layer base {
+  /* ═══════════════════════════════════════════
+     TWILIGHT (default) — Soft Dark with Depth
+     ═══════════════════════════════════════════ */
+  :root,
+  [data-theme="twilight"] {
+    --background: 220 14% 10%;
+    --foreground: 220 14% 92%;
+    --card: 220 14% 14%;
+    --card-foreground: 220 14% 92%;
+    --popover: 220 14% 18%;
+    --popover-foreground: 220 14% 92%;
+    --primary: 234 89% 73%;
+    --primary-foreground: 243 47% 20%;
+    --secondary: 220 10% 30%;
+    --secondary-foreground: 220 14% 92%;
+    --muted: 220 10% 25%;
+    --muted-foreground: 220 14% 65%;
+    --accent: 261 72% 22%;
+    --accent-foreground: 255 91% 76%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 85% 97%;
+    --border: 220 10% 22%;
+    --input: 220 10% 22%;
+    --ring: 234 89% 73%;
+    --radius: 0.75rem;
+
+    --profit-positive: 152 44% 38%;
+    --profit-negative: 4 58% 50%;
+    --profit-neutral: 0 0% 55%;
+
+    --chart-1: 234 89% 73%;
+    --chart-2: 255 91% 76%;
+    --chart-3: 270 95% 75%;
+    --chart-4: 238 83% 66%;
+    --chart-5: 0 0% 45%;
+
+    --font-display: 'Space Mono', monospace;
+    --font-body: 'DM Sans', sans-serif;
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'EB Garamond', ui-serif, Georgia, serif;
+    --font-mono: 'Fira Code', ui-monospace, monospace;
+
+    --shadow-2xs: 0 1px 2px 0 hsl(0 0% 0% / 0.1);
+    --shadow-xs: 0 1px 3px 0 hsl(0 0% 0% / 0.12);
+    --shadow-sm: 0 2px 6px -1px hsl(0 0% 0% / 0.15);
+    --shadow-md: 0 4px 12px -2px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 8px 20px -4px hsl(0 0% 0% / 0.25);
+    --shadow-xl: 0 16px 40px -8px hsl(0 0% 0% / 0.3);
+    --shadow-2xl: 0 24px 50px -12px hsl(0 0% 0% / 0.4);
+
+    --brand-depth: 0 4px 12px -2px hsl(0 0% 0% / 0.2);
+    --container-width: 36rem;
+    --input-height: 2.5rem;
+    --card-padding: 1.25rem;
+    --spacing: 0.25rem;
+    --tracking-normal: 0em;
+
+    --sidebar-background: 220 14% 12%;
+    --sidebar-foreground: 220 14% 92%;
+    --sidebar-primary: 234 89% 73%;
+    --sidebar-primary-foreground: 243 47% 20%;
+    --sidebar-accent: 255 91% 76%;
+    --sidebar-accent-foreground: 261 72% 22%;
+    --sidebar-border: 220 10% 22%;
+    --sidebar-ring: 234 89% 73%;
+  }
+
+  /* ═══════════════════════════════════════════
+     ONYX — Pitch Dark, Flat Void
+     ═══════════════════════════════════════════ */
+  [data-theme="onyx"] {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 8%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 16%;
+    --input: 0 0% 12%;
+    --ring: 0 0% 100%;
+    --radius: 0px;
+
+    --profit-positive: 152 60% 45%;
+    --profit-negative: 0 72% 55%;
+    --profit-neutral: 0 0% 45%;
+
+    --chart-1: 0 0% 90%;
+    --chart-2: 0 0% 70%;
+    --chart-3: 0 0% 50%;
+    --chart-4: 0 0% 35%;
+    --chart-5: 0 0% 20%;
+
+    --font-display: 'IBM Plex Mono', monospace;
+    --font-body: 'IBM Plex Mono', monospace;
+    --font-sans: 'IBM Plex Mono', ui-monospace, monospace;
+    --font-serif: 'IBM Plex Mono', monospace;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --shadow-2xs: none;
+    --shadow-xs: none;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+    --shadow-xl: none;
+    --shadow-2xl: none;
+
+    --brand-depth: none;
+    --container-width: 36rem;
+    --input-height: 2.5rem;
+    --card-padding: 1.25rem;
+
+    --sidebar-background: 0 0% 2%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 8%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 16%;
+    --sidebar-ring: 0 0% 100%;
+  }
+
+
+  /* ═══════════════════════════════════════════
+     VINTAGE LEDGER — Cream Sepia, Serif, Inset
+     ═══════════════════════════════════════════ */
+  [data-theme="vintage-ledger"] {
+    --background: 40 30% 92%;
+    --foreground: 30 20% 15%;
+    --card: 40 35% 95%;
+    --card-foreground: 30 20% 15%;
+    --popover: 40 30% 90%;
+    --popover-foreground: 30 20% 15%;
+    --primary: 25 60% 35%;
+    --primary-foreground: 40 35% 95%;
+    --secondary: 35 15% 75%;
+    --secondary-foreground: 30 20% 15%;
+    --muted: 35 15% 82%;
+    --muted-foreground: 30 15% 40%;
+    --accent: 40 40% 88%;
+    --accent-foreground: 25 50% 30%;
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 40 35% 95%;
+    --border: 35 20% 78%;
+    --input: 35 20% 85%;
+    --ring: 25 60% 35%;
+    --radius: 0.25rem;
+
+    --profit-positive: 140 35% 30%;
+    --profit-negative: 0 50% 40%;
+    --profit-neutral: 30 10% 50%;
+
+    --chart-1: 25 60% 35%;
+    --chart-2: 35 50% 45%;
+    --chart-3: 15 45% 40%;
+    --chart-4: 45 40% 50%;
+    --chart-5: 30 15% 60%;
+
+    --font-display: 'EB Garamond', serif;
+    --font-body: 'Lora', serif;
+    --font-sans: 'Lora', ui-serif, Georgia, serif;
+    --font-serif: 'EB Garamond', ui-serif, Georgia, serif;
+    --font-mono: 'Fira Code', ui-monospace, monospace;
+
+    --shadow-2xs: inset 0 1px 2px hsl(30 20% 15% / 0.08);
+    --shadow-xs: inset 0 1px 3px hsl(30 20% 15% / 0.1);
+    --shadow-sm: inset 0 2px 4px hsl(30 20% 15% / 0.12);
+    --shadow-md: inset 0 3px 6px hsl(30 20% 15% / 0.15);
+    --shadow-lg: inset 0 4px 10px hsl(30 20% 15% / 0.18);
+    --shadow-xl: inset 0 6px 14px hsl(30 20% 15% / 0.2);
+    --shadow-2xl: inset 0 8px 20px hsl(30 20% 15% / 0.25);
+
+    --brand-depth: inset 0 3px 6px hsl(30 20% 15% / 0.15);
+    --container-width: 36rem;
+    --input-height: 2.75rem;
+    --card-padding: 1.5rem;
+
+    --sidebar-background: 40 30% 90%;
+    --sidebar-foreground: 30 20% 15%;
+    --sidebar-primary: 25 60% 35%;
+    --sidebar-primary-foreground: 40 35% 95%;
+    --sidebar-accent: 40 40% 88%;
+    --sidebar-accent-foreground: 25 50% 30%;
+    --sidebar-border: 35 20% 78%;
+    --sidebar-ring: 25 60% 35%;
+  }
+
+  /* ═══════════════════════════════════════════
+     BENTO SPACIOUS — Roomy, Heavy Shadows
+     ═══════════════════════════════════════════ */
+  [data-theme="bento-spacious"] {
+    --background: 220 20% 96%;
+    --foreground: 220 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+    --popover: 220 20% 94%;
+    --popover-foreground: 220 20% 10%;
+    --primary: 234 70% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 15% 85%;
+    --secondary-foreground: 220 20% 10%;
+    --muted: 220 15% 90%;
+    --muted-foreground: 220 10% 45%;
+    --accent: 250 80% 94%;
+    --accent-foreground: 250 70% 50%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 88%;
+    --input: 220 15% 90%;
+    --ring: 234 70% 55%;
+    --radius: 1.25rem;
+
+    --profit-positive: 152 44% 38%;
+    --profit-negative: 4 58% 50%;
+    --profit-neutral: 0 0% 55%;
+
+    --chart-1: 234 70% 55%;
+    --chart-2: 260 60% 60%;
+    --chart-3: 200 70% 50%;
+    --chart-4: 170 50% 45%;
+    --chart-5: 220 15% 65%;
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'EB Garamond', ui-serif, Georgia, serif;
+    --font-mono: 'Fira Code', ui-monospace, monospace;
+
+    --shadow-2xs: 0 2px 4px hsl(220 20% 10% / 0.04);
+    --shadow-xs: 0 2px 6px hsl(220 20% 10% / 0.06);
+    --shadow-sm: 0 4px 10px hsl(220 20% 10% / 0.08);
+    --shadow-md: 0 6px 16px hsl(220 20% 10% / 0.1);
+    --shadow-lg: 0 10px 24px -4px hsl(220 20% 10% / 0.12);
+    --shadow-xl: 0 16px 40px -8px hsl(220 20% 10% / 0.15);
+    --shadow-2xl: 0 24px 56px -12px hsl(220 20% 10% / 0.2);
+
+    --brand-depth: 0 8px 24px -4px hsl(220 20% 10% / 0.12);
+    --container-width: 42rem;
+    --input-height: 3.25rem;
+    --card-padding: 2rem;
+
+    --sidebar-background: 220 20% 97%;
+    --sidebar-foreground: 220 20% 10%;
+    --sidebar-primary: 234 70% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 250 80% 94%;
+    --sidebar-accent-foreground: 250 70% 50%;
+    --sidebar-border: 220 15% 88%;
+    --sidebar-ring: 234 70% 55%;
+  }
+
+  /* ═══════════════════════════════════════════
+     COMPACT PRO — Dense, Minimal, Power-User
+     ═══════════════════════════════════════════ */
+  [data-theme="compact-pro"] {
+    --background: 220 12% 9%;
+    --foreground: 220 10% 88%;
+    --card: 220 12% 12%;
+    --card-foreground: 220 10% 88%;
+    --popover: 220 12% 15%;
+    --popover-foreground: 220 10% 88%;
+    --primary: 200 80% 55%;
+    --primary-foreground: 220 12% 9%;
+    --secondary: 220 10% 22%;
+    --secondary-foreground: 220 10% 88%;
+    --muted: 220 10% 18%;
+    --muted-foreground: 220 8% 55%;
+    --accent: 200 60% 18%;
+    --accent-foreground: 200 80% 65%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 10% 20%;
+    --input: 220 10% 18%;
+    --ring: 200 80% 55%;
+    --radius: 0.375rem;
+
+    --profit-positive: 160 60% 42%;
+    --profit-negative: 0 65% 52%;
+    --profit-neutral: 220 8% 50%;
+
+    --chart-1: 200 80% 55%;
+    --chart-2: 180 60% 50%;
+    --chart-3: 220 60% 60%;
+    --chart-4: 160 50% 45%;
+    --chart-5: 220 10% 45%;
+
+    --font-display: 'IBM Plex Mono', monospace;
+    --font-body: 'IBM Plex Mono', monospace;
+    --font-sans: 'IBM Plex Mono', ui-monospace, monospace;
+    --font-serif: 'IBM Plex Mono', monospace;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --shadow-2xs: 0 1px 2px hsl(0 0% 0% / 0.1);
+    --shadow-xs: 0 1px 2px hsl(0 0% 0% / 0.12);
+    --shadow-sm: 0 1px 3px hsl(0 0% 0% / 0.14);
+    --shadow-md: 0 2px 4px hsl(0 0% 0% / 0.16);
+    --shadow-lg: 0 3px 8px hsl(0 0% 0% / 0.18);
+    --shadow-xl: 0 4px 12px hsl(0 0% 0% / 0.2);
+    --shadow-2xl: 0 6px 16px hsl(0 0% 0% / 0.25);
+
+    --brand-depth: 0 2px 4px hsl(0 0% 0% / 0.16);
+    --container-width: 30rem;
+    --input-height: 2rem;
+    --card-padding: 0.75rem;
+
+    --sidebar-background: 220 12% 10%;
+    --sidebar-foreground: 220 10% 88%;
+    --sidebar-primary: 200 80% 55%;
+    --sidebar-primary-foreground: 220 12% 9%;
+    --sidebar-accent: 200 60% 18%;
+    --sidebar-accent-foreground: 200 80% 65%;
+    --sidebar-border: 220 10% 20%;
+    --sidebar-ring: 200 80% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-property: background-color, color, border-color, box-shadow, border-radius, fill, stroke, opacity;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-in-out;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+}
+
+/* Apply layout CSS variables globally */
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+.h-10 {
+  height: var(--input-height, 2.5rem);
+}
+
